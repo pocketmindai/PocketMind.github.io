@@ -1,0 +1,6 @@
+{
+  "name": "PocketMind — Offline On-Device AI Chat",
+  "description": "100% private, offline-capable AI assistant running open-source LLMs directly in your browser with WebGPU and WASM fallback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
